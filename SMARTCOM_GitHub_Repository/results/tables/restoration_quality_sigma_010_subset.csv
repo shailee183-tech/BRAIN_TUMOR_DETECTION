@@ -1,0 +1,4 @@
+Method,Noise_Level,Images,Mean_PSNR_dB,Mean_SSIM
+BM3D,0.1,50,20.5024,0.4475
+Conventional DnCNN,0.1,50,30.5667,0.7238
+Task-driven DnCNN,0.1,50,26.19,0.4465

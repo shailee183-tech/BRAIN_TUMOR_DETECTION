@@ -1,0 +1,17 @@
+Method,Noise_Level,Macro_F1
+Clean ResNet50 (Noisy),0.05,0.5816
+Noise-augmented ResNet50,0.05,0.8776
+Conventional DnCNN + ResNet50,0.05,0.8006
+Task-driven DnCNN + ResNet50,0.05,0.8798
+Clean ResNet50 (Noisy),0.1,0.1529
+Noise-augmented ResNet50,0.1,0.8753
+Conventional DnCNN + ResNet50,0.1,0.59
+Task-driven DnCNN + ResNet50,0.1,0.8545
+Clean ResNet50 (Noisy),0.15,0.14
+Noise-augmented ResNet50,0.15,0.8812
+Conventional DnCNN + ResNet50,0.15,0.3613
+Task-driven DnCNN + ResNet50,0.15,0.7857
+Clean ResNet50 (Noisy),0.2,0.14
+Noise-augmented ResNet50,0.2,0.8706
+Conventional DnCNN + ResNet50,0.2,0.3092
+Task-driven DnCNN + ResNet50,0.2,0.7038

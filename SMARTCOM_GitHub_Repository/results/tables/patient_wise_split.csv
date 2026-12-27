@@ -1,0 +1,4 @@
+Split,Patients,Images,Meningioma,Glioma,Pituitary
+Train,163,2150,468,1010,672
+Validation,23,316,81,136,99
+Test,47,598,159,280,159
